@@ -1,0 +1,7 @@
+{
+  "name": "tv-app-audit",
+  "owner": { "name": "Ajay Kumar" },
+  "plugins": [
+    { "name": "tv-app-audit", "source": "./", "description": "Audit Samsung Tizen and LG webOS apps, consumer TV and digital signage." }
+  ]
+}

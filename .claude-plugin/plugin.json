@@ -1,0 +1,6 @@
+{
+  "name": "tv-app-audit",
+  "description": "Audit Samsung Tizen and LG webOS apps, consumer TV and digital signage, against the makers' published rules.",
+  "version": "1.0.0",
+  "author": { "name": "Ajay Kumar" }
+}
